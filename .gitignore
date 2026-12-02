@@ -1,0 +1,6 @@
+# This is the file that tells other files what my config file is called, and to ignore some of python's stuff
+# Python chache files
+__pycache__/
+
+# The secrets file
+config.py
